@@ -3,9 +3,9 @@ spring:
     name: ChatApp
 
   datasource:
-    url: jdbc:mysql://${MYSQLHOST:localhost}:${MYSQLPORT:3306}/${MYSQLDATABASE:chatapp}?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
-    username: ${MYSQLUSER:root}
-    password: ${MYSQLPASSWORD:9363}
+    url: jdbc:mysql://hayabusa.proxy.rlwy.net:11163/railway?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: MfQdNHNeAqeJxvJdguCEXmUnvfRrvWXJ
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
