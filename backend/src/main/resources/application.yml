@@ -23,7 +23,7 @@ spring:
       max-request-size: 500MB
 
 server:
-  port: 7474
+  port: ${PORT:7474}
 
 # JWT Configuration
 app:
