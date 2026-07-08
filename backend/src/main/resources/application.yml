@@ -3,10 +3,10 @@ spring:
     name: ChatApp
 
   datasource:
-    url: jdbc:mysql://localhost:3306/chatapp?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
-    username: root
-    password: "9363"
-    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:postgresql://db.cevpbslyzjtzwbngeaxqi.supabase.co:5432/postgres
+    username: postgres
+    password: oneycity@047
+    driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
@@ -14,7 +14,7 @@ spring:
     show-sql: false
     properties:
       hibernate:
-        dialect: org.hibernate.dialect.MySQLDialect
+        dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
 
   servlet:
