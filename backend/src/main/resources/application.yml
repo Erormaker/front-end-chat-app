@@ -3,7 +3,7 @@ spring:
     name: ChatApp
 
   datasource:
-    url: jdbc:mysql://hayabusa.proxy.rlwy.net:3306/railway?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+    url: jdbc:mysql://hayabusa.proxy.rlwy.net:11163/railway?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
     username: root
     password: oeTLQcjSLuvHBjqexkJFVsCAckQhiyGd
     driver-class-name: com.mysql.cj.jdbc.Driver
