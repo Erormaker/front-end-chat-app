@@ -14,7 +14,7 @@ export const SocketProvider = ({ children }) => {
   useEffect(() => {
     if (user) {
       const token = sessionStorage.getItem('accessToken');
-      const wsUrl = import.meta.env.PROD ? 'wss://mgc1iipp.up.railway.app/ws' : 'ws://localhost:7474/ws';
+      const wsUrl = import.meta.env.PROD ? 'wss://chat-app-production-c6f6.up.railway.app/ws' : 'ws://localhost:7474/ws';
       
       // Convert HTTP url to WS url
       const brokerURL = wsUrl.replace(/^http/, 'ws');
