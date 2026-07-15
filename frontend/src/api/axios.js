@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.PROD ? 'https://chat-app-production-c6f6.up.railway.app/api' : 'http://localhost:7474/api',
+  baseURL: import.meta.env.PROD ? 'https://chat-app-backend-production-907e.up.railway.app/api' : 'http://localhost:7474/api',
   headers: {
     'Content-Type': 'application/json',
   },
@@ -36,7 +36,7 @@ api.interceptors.response.use(
         }
 
         const res = await axios.post(
-          `${import.meta.env.PROD ? 'https://chat-app-production-c6f6.up.railway.app/api' : 'http://localhost:7474/api'}/auth/refresh`,
+          `${import.meta.env.PROD ? 'https://chat-app-backend-production-907e.up.railway.app/api' : 'http://localhost:7474/api'}/auth/refresh`,
           { refreshToken }
         );
 
